@@ -1,0 +1,1 @@
+ALTER TABLE `pipeline_nodes` ADD `deepeval_config` text;
